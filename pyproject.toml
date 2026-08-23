@@ -1,0 +1,23 @@
+[project]
+name = "azure-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sohamghag", email = "sohamghag.dev@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.141.1",
+    "fastmcp>=3.4.7",
+    "python-dotenv>=1.2.3",
+    "semantic-kernel>=1.44.1",
+    "supabase>=2.31.0",
+]
+
+[project.scripts]
+azure-ai-agent = "azure_ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
