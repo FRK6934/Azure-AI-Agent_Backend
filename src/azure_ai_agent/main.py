@@ -5,7 +5,7 @@ from pydantic import BaseModel
 from contextlib import asynccontextmanager
 from supabase import create_client, Client
 import os
-from agent import create_agent
+from azure_ai_agent.agent import create_agent
 
 class ChatRequest(BaseModel):
     message: str
